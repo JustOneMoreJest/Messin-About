@@ -1,11 +1,11 @@
 # Jest Hub
 
-A playful little archive for notes, ideas, and projects. The first feature is a lightweight plain-text note-taking workspace with collections, search, favorites, autosave, and text export.
+Jest Hub is a modern, playful launchpad for writing and personal projects. The **Home** screen links into Writing & Notes and its Ideas, Projects, and Personal collections.
 
-## Notes and privacy
+## Writing & Notes
 
-Notes are stored in your browser's local storage on the device where you use the site. They are not synced to GitHub or another device. Use **Export** in the editor to download a plain-text backup.
+The notes workspace supports rich-text formatting, headings, quotes, bulleted and numbered lists, checklists, search, collections, favorites, duplicate, print, and plain-text export. Notes autosave in browser local storage on the current device; they are not synced between devices or uploaded to GitHub. Export notes to keep a separate backup.
 
 ## GitHub Pages
 
-The site entry point is `index.html` in the repository root. Enable GitHub Pages in **Settings → Pages**, selecting the `main` branch and `/(root)` as the publishing source.
+The website entry point is `index.html` in the repository root. Enable GitHub Pages in **Settings → Pages**, selecting the `main` branch and `/(root)` as the publishing source.
