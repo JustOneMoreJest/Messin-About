@@ -3,76 +3,185 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f6f4">
-  <meta name="description" content="Jest Hub — a calm, playful home for your writing and ideas.">
-  <title>Jest Hub — Home</title>
-  <style>
-    :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,system-ui,sans-serif;color:#252525;background:#f6f6f4;font-synthesis:none;text-rendering:optimizeLegibility;--bg:#f6f6f4;--paper:#fff;--ink:#252525;--muted:#858585;--line:#e9e9e6;--yellow:#f6cf58;--yellow-light:#fff7d9;--blue:#5870dd;--shadow:0 10px 32px rgba(0,0,0,.045)}*{box-sizing:border-box}body{margin:0;min-height:100vh}button,input,textarea,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,textarea:focus-visible,[contenteditable=true]:focus-visible{outline:3px solid #aeb9ff;outline-offset:2px}.app{min-height:100vh;display:grid;grid-template-columns:235px minmax(0,1fr)}.sidebar{background:#fbfbfa;border-right:1px solid var(--line);padding:24px 14px 15px;display:flex;flex-direction:column;gap:26px}.brand{display:flex;align-items:center;gap:10px;padding:0 8px}.brand-icon{width:38px;height:38px;border-radius:13px;background:var(--yellow);display:grid;place-items:center;font-size:20px;font-weight:900;color:#443919}.brand-name{font-weight:850;font-size:17px;letter-spacing:-.04em}.brand-sub{font-size:11px;color:var(--muted);margin-top:2px}.nav-label{font-size:10px;color:#a1a1a1;font-weight:800;letter-spacing:.13em;text-transform:uppercase;padding:0 10px;margin-bottom:7px}.nav{display:grid;gap:3px}.nav button{width:100%;border:0;background:transparent;border-radius:10px;text-align:left;padding:10px;color:#666;font-size:13px;font-weight:650;display:flex;align-items:center;gap:10px}.nav button:hover{background:#f0f0ed}.nav button.active{background:var(--yellow-light);color:#67541c}.ico{width:18px;text-align:center}.dot{width:9px;height:9px;border-radius:50%;background:#e5a96c;margin:0 4px}.nav button[data-filter="Projects"] .dot{background:#898dde}.nav button[data-filter="Personal"] .dot{background:#71a583}.nav button[data-filter="Ideas"] .dot{background:#e48a8d}.tip{margin-top:auto;background:#f0efeb;border-radius:13px;padding:13px;color:#777;font-size:11px;line-height:1.55}.tip strong{display:block;color:#444;margin-bottom:3px}.main{min-width:0;padding:25px clamp(16px,4vw,52px) 40px}.topbar{height:39px;display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:37px}.crumb{font-size:12px;color:var(--muted)}.crumb strong{color:#444}.top-actions{display:flex;gap:8px;align-items:center}.searchbox{position:relative}.searchbox span{position:absolute;left:11px;top:7px;color:#999}.searchbox input{width:min(230px,32vw);border:1px solid var(--line);border-radius:10px;background:white;padding:9px 10px 9px 31px;font-size:12px}.primary{border:0;border-radius:10px;background:#282828;color:white;padding:10px 14px;font-size:12px;font-weight:750}.primary:hover{background:#444}.primary.yellow{background:var(--yellow);color:#38311d}.primary.yellow:hover{background:#edc34c}.view{display:none}.view.active{display:block}.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin-bottom:27px}.eyebrow{font-size:10px;color:#9b812a;font-weight:850;text-transform:uppercase;letter-spacing:.13em;margin-bottom:10px}.hero h1,.page-head h1{font-size:clamp(31px,4vw,44px);line-height:1.04;letter-spacing:-.06em;margin:0}.hero p,.page-head p{font-size:13px;color:var(--muted);margin:10px 0 0}.today{color:var(--muted);font-size:12px;white-space:nowrap}.feature{border-radius:18px;background:linear-gradient(115deg,#fff1bc,#ffe7a0 60%,#fff0c1);padding:24px 27px;min-height:174px;display:flex;align-items:center;justify-content:space-between;position:relative;overflow:hidden;margin-bottom:27px}.feature:after{content:'✎';position:absolute;right:9%;top:-54px;font-size:200px;color:#fff9de;transform:rotate(-13deg);pointer-events:none}.feature-content{position:relative;z-index:1}.feature-label{font-size:10px;font-weight:850;letter-spacing:.12em;text-transform:uppercase;color:#907735}.feature h2{font-size:24px;letter-spacing:-.04em;margin:8px 0 6px}.feature p{font-size:12px;color:#746b50;margin:0 0 16px}.section-title{font-size:14px;font-weight:780;margin:0 0 13px}.home-grid{display:grid;grid-template-columns:1.3fr .8fr;gap:26px}.category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category-card{background:white;border:1px solid var(--line);border-radius:13px;text-align:left;padding:14px;min-height:100px;transition:.16s}.category-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#d8d8d4}.category-emoji{width:29px;height:29px;border-radius:9px;background:var(--yellow-light);display:grid;place-items:center;margin-bottom:9px}.category-card:nth-child(2) .category-emoji{background:#eef0ff}.category-card:nth-child(3) .category-emoji{background:#fff0eb}.category-card:nth-child(4) .category-emoji{background:#eef6f0}.category-name{font-weight:760;font-size:12px}.category-caption{font-size:10px;color:var(--muted);margin-top:4px}.recent{display:grid;gap:8px}.recent button{border:1px solid var(--line);border-radius:11px;background:white;text-align:left;padding:11px}.recent button:hover{background:#fcfcfa}.recent-title{font-size:12px;font-weight:730}.recent-preview{font-size:10px;color:var(--muted);margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.recent-meta{font-size:9px;color:#aaa;margin-top:8px}.empty{padding:18px;border:1px dashed var(--line);border-radius:11px;color:var(--muted);font-size:11px;line-height:1.5}.page-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:20px}.page-head .eyebrow{color:var(--blue)}.workspace{display:grid;grid-template-columns:minmax(220px,275px) minmax(0,1fr);gap:14px;min-height:550px}.list-panel,.editor{border:1px solid var(--line);border-radius:15px;background:white;box-shadow:var(--shadow);min-width:0}.list-panel{display:flex;flex-direction:column;overflow:hidden}.list-head{height:45px;padding:0 14px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:760}.list-head span+span{color:#aaa;font-weight:500}.note-list{padding:7px;overflow:auto;max-height:620px}.note{width:100%;display:block;border:0;border-radius:10px;background:transparent;text-align:left;padding:11px;color:var(--ink);margin:2px 0}.note:hover{background:#f7f7f4}.note.selected{background:#fff6d8}.note-title-row{font-size:12px;font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.note-preview{font-size:10px;color:#888;line-height:1.45;margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.note-meta{display:flex;justify-content:space-between;font-size:9px;color:#aaa;margin-top:8px}.editor{padding:18px clamp(14px,2.4vw,28px);display:flex;flex-direction:column}.editor-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:15px}.save-state{font-size:10px;color:#999;display:flex;align-items:center;gap:6px}.save-state:before{content:'';width:7px;height:7px;border-radius:50%;background:#65a37b}.tools{display:flex;gap:3px;flex-wrap:wrap;justify-content:flex-end}.tool{border:0;background:transparent;color:#666;border-radius:7px;padding:6px 7px;font-size:10px}.tool:hover{background:#f1f1ee}.tool:disabled{opacity:.4;cursor:not-allowed}.title-input{width:100%;border:0;resize:none;outline:0!important;padding:0;min-height:42px;font-size:clamp(23px,3vw,31px);font-weight:780;letter-spacing:-.05em;color:var(--ink)}.title-input::placeholder{color:#c6c6c2}.meta{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:9px 0 12px;color:#aaa;font-size:10px;margin-bottom:8px}.meta select{border:1px solid var(--line);border-radius:6px;background:#fafaf8;padding:4px 6px;color:#666;font-size:10px}.meta #words{margin-left:auto}.toolbar{display:flex;align-items:center;gap:2px;flex-wrap:wrap;border-bottom:1px solid #f0f0ed;padding:3px 0 8px;margin-bottom:8px}.toolbar button{min-width:28px;height:27px;border:0;border-radius:6px;background:transparent;color:#555;font-size:12px}.toolbar button:hover{background:#f1f1ee}.toolbar select{border:0;background:transparent;color:#666;font-size:10px}.divider{height:16px;width:1px;background:var(--line);margin:0 4px}.body-editor{flex:1;min-height:280px;overflow:auto;outline:0!important;line-height:1.8;font-size:13px;color:#414141;overflow-wrap:anywhere}.body-editor:empty:before{content:attr(data-placeholder);color:#b4b4b0;pointer-events:none}.body-editor h2{font-size:20px}.body-editor h3{font-size:16px}.body-editor blockquote{margin-left:0;padding-left:13px;border-left:3px solid var(--yellow);color:#777}.body-editor ul,.body-editor ol{padding-left:23px}.body-editor input[type=checkbox]{accent-color:#deb638}.footer{border-top:1px solid #f0f0ed;padding-top:9px;display:flex;justify-content:space-between;color:#aaa;font-size:9px}.empty-list{text-align:center;padding:25px 12px;color:#999;font-size:11px;line-height:1.5}[hidden]{display:none!important}
-    @media(max-width:900px){.app{grid-template-columns:205px minmax(0,1fr)}.home-grid{grid-template-columns:1fr}.workspace{grid-template-columns:220px minmax(0,1fr)}}
-    @media(max-width:650px){.app{display:block}.sidebar{position:sticky;top:0;z-index:3;height:58px;padding:8px 12px;flex-direction:row;align-items:center;justify-content:space-between;border-right:0;border-bottom:1px solid var(--line)}.sidebar>div:not(.brand){display:none}.brand-icon{width:34px;height:34px}.main{padding:17px 12px 30px}.topbar{height:34px;margin-bottom:24px}.crumb{display:none}.topbar:before{content:'Jest Hub';font-weight:800;font-size:13px}.searchbox input{width:min(150px,38vw)}.today{display:none}.feature{min-height:160px;padding:19px}.feature:after{right:-2%;font-size:155px}.home-grid{gap:22px}.workspace{grid-template-columns:1fr;min-height:0}.list-panel{max-height:190px}.note-list{display:flex;overflow:auto;max-height:145px}.note{min-width:170px;max-width:215px;align-self:flex-start}.editor{min-height:455px}.body-editor{min-height:230px}.page-head{margin-bottom:14px}}
-    @media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
-  </style>
+  <meta name="theme-color" content="#17151d">
+  <meta name="description" content="Jest Hub — a quiet, dark home for notes and ideas.">
+  <link rel="icon" href="data:,">
+  <title>Jest Hub</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <div class="app">
-    <aside class="sidebar" aria-label="Jest Hub navigation">
-      <div class="brand"><div class="brand-icon" aria-hidden="true">J</div><div><div class="brand-name">Jest Hub</div><div class="brand-sub">your space, in one place</div></div></div>
-      <div><div class="nav-label">Hub</div><nav class="nav"><button id="homeNav" class="active"><span class="ico">⌂</span>Home</button><button id="writingNav"><span class="ico">▤</span>Writing &amp; Notes</button></nav></div>
-      <div><div class="nav-label">Collections</div><nav class="nav"><button data-filter="Ideas"><span class="dot"></span>Ideas</button><button data-filter="Projects"><span class="dot"></span>Projects</button><button data-filter="Personal"><span class="dot"></span>Personal</button></nav></div>
-      <div><div class="nav-label">Shortcuts</div><nav class="nav"><button id="favoritesNav"><span class="ico">♡</span>Favorites</button><button id="allNotesNav"><span class="ico">☷</span>All notes</button></nav></div>
-      <div class="tip"><strong>Your notes stay yours ✨</strong>Autosaved in this browser on this device. Export a copy whenever you like.</div>
+  <div class="shell">
+    <aside class="sidebar">
+      <button class="brand" id="homeNav" aria-label="Go to Jest Hub home">
+        <span class="brand-mark">J</span>
+        <span>
+          <strong>Jest Hub</strong>
+          <small>Personal archive</small>
+        </span>
+      </button>
+
+      <nav class="side-nav" aria-label="Primary">
+        <span class="nav-label">Workspace</span>
+        <button class="nav-item" id="mobileHomeNav">
+          <span class="nav-icon" aria-hidden="true">⌂</span>
+          <span>Home</span>
+        </button>
+        <button class="nav-item active" id="writingNav">
+          <span class="nav-icon" aria-hidden="true">✎</span>
+          <span>Writing &amp; Notes</span>
+          <span class="nav-count" id="allCount">0</span>
+        </button>
+        <button class="nav-item" id="favoritesNav">
+          <span class="nav-icon" aria-hidden="true">♡</span>
+          <span>Favorites</span>
+          <span class="nav-count" id="favoriteCount">0</span>
+        </button>
+      </nav>
+
+      <nav class="collections" aria-label="Collections">
+        <span class="nav-label">Collections</span>
+        <button class="collection" data-filter="Ideas"><span class="collection-dot lavender"></span>Ideas</button>
+        <button class="collection" data-filter="Projects"><span class="collection-dot plum"></span>Projects</button>
+        <button class="collection" data-filter="Personal"><span class="collection-dot violet"></span>Personal</button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <span class="status-dot"></span>
+        <span>Saved locally</span>
+      </div>
     </aside>
+
     <main class="main">
-      <header class="topbar"><div class="crumb"><strong>Jest Hub</strong><span id="crumbPath">　/　Home</span></div><div class="top-actions"><label class="searchbox" id="searchWrap" hidden><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search notes…" aria-label="Search notes"></label><button class="primary yellow" id="newButton" hidden>＋ New note</button></div></header>
-      <section id="homeView" class="view active">
-        <div class="hero"><div><div class="eyebrow">Your personal launchpad</div><h1>Welcome to your hub.</h1><p>A fresh little corner for things you’re thinking, writing, and making.</p></div><div id="today" class="today"></div></div>
-        <section class="feature"><div class="feature-content"><div class="feature-label">Your writing desk</div><h2>Catch the thought.</h2><p>Quick notes, big ideas, plans, lists — all welcome here.</p><button class="primary" id="openWriting">Open Writing &amp; Notes　→</button></div></section>
-        <div class="home-grid"><section><h2 class="section-title">Explore your hub</h2><div class="category-grid"><button class="category-card" data-open="All"><span class="category-emoji">✎</span><div class="category-name">Writing &amp; Notes</div><div class="category-caption">Drafts, thoughts, and lists</div></button><button class="category-card" data-open="Ideas"><span class="category-emoji">✧</span><div class="category-name">Ideas</div><div class="category-caption">Keep the sparks</div></button><button class="category-card" data-open="Projects"><span class="category-emoji">▦</span><div class="category-name">Projects</div><div class="category-caption">Plans and progress</div></button><button class="category-card" data-open="Personal"><span class="category-emoji">♡</span><div class="category-name">Personal</div><div class="category-caption">Your everyday notes</div></button></div></section><section><h2 class="section-title">Recently updated</h2><div id="recent" class="recent"></div></section></div>
+      <section id="homeView" class="view home-view">
+        <header class="home-header">
+          <div>
+            <p class="eyebrow" id="today"></p>
+            <h1>Good to see you.</h1>
+          </div>
+          <button class="icon-button profile" aria-label="Profile">J</button>
+        </header>
+
+        <button class="hero-card" id="openWriting">
+          <span class="hero-copy">
+            <span class="hero-kicker">Writing &amp; Notes</span>
+            <strong>What are you thinking?</strong>
+            <small>Open your private writing desk</small>
+          </span>
+          <span class="hero-arrow" aria-hidden="true">↗</span>
+        </button>
+
+        <div class="home-content">
+          <section>
+            <div class="section-heading">
+              <h2>Collections</h2>
+              <span id="homeNoteCount"></span>
+            </div>
+            <div class="category-grid">
+              <button class="category-card" data-open="Ideas">
+                <span class="category-symbol">✦</span>
+                <span><strong>Ideas</strong><small id="ideasCount">0 notes</small></span>
+                <span class="card-arrow">›</span>
+              </button>
+              <button class="category-card" data-open="Projects">
+                <span class="category-symbol">▦</span>
+                <span><strong>Projects</strong><small id="projectsCount">0 notes</small></span>
+                <span class="card-arrow">›</span>
+              </button>
+              <button class="category-card" data-open="Personal">
+                <span class="category-symbol">♡</span>
+                <span><strong>Personal</strong><small id="personalCount">0 notes</small></span>
+                <span class="card-arrow">›</span>
+              </button>
+            </div>
+          </section>
+
+          <section class="recent-section">
+            <div class="section-heading">
+              <h2>Recent</h2>
+            </div>
+            <div id="recent" class="recent-list"></div>
+          </section>
+        </div>
       </section>
-      <section id="notesView" class="view">
-        <div class="page-head"><div><div class="eyebrow">Your writing desk</div><h1 id="notesHeading">Writing &amp; Notes</h1><p>A calm place to capture a thought before it wanders off.</p></div></div>
-        <div class="workspace"><section class="list-panel" aria-label="Notes list"><div class="list-head"><span id="listHeading">All notes</span><span id="listCount">0</span></div><div class="note-list" id="noteList"></div></section><section class="editor" aria-label="Note editor"><div class="editor-bar"><span id="saveState" class="save-state" aria-live="polite">Saved on this device</span><div class="tools"><button class="tool" id="favorite" title="Toggle favorite">♡ Favorite</button><button class="tool" id="duplicate" title="Duplicate note">▣ Copy</button><button class="tool" id="export" title="Download plain-text copy">↓ Export</button><button class="tool" id="print" title="Print note">⎙ Print</button><button class="tool" id="delete" title="Delete note">⌫ Delete</button></div></div><textarea class="title-input" id="noteTitle" rows="1" placeholder="Untitled" aria-label="Note title"></textarea><div class="meta"><span>In</span><select id="category" aria-label="Note collection"><option>Ideas</option><option>Projects</option><option>Personal</option></select><span>·</span><span id="edited"></span><span id="words">0 words</span></div><div class="toolbar" role="toolbar" aria-label="Formatting"><select id="blockStyle" aria-label="Paragraph style"><option value="p">Body</option><option value="h2">Title</option><option value="h3">Heading</option><option value="blockquote">Quote</option></select><span class="divider"></span><button type="button" data-cmd="bold" aria-label="Bold"><b>B</b></button><button type="button" data-cmd="italic" aria-label="Italic"><i>I</i></button><button type="button" data-cmd="underline" aria-label="Underline"><u>U</u></button><span class="divider"></span><button type="button" data-cmd="insertUnorderedList" aria-label="Bulleted list">☷</button><button type="button" data-cmd="insertOrderedList" aria-label="Numbered list">1.</button><button type="button" id="checklist" aria-label="Insert checklist">☑</button></div><div id="noteBody" class="body-editor" contenteditable="true" role="textbox" aria-label="Note content" aria-multiline="true" data-placeholder="Start writing… Make a list, capture an idea, or get it out of your head."></div><div class="footer"><span id="characters">0 characters</span><span>Rich text · autosaves in this browser</span></div></section></div>
+
+      <section id="notesView" class="view notes-view">
+        <header class="notes-header">
+          <button class="mobile-back" id="mobileBack" aria-label="Back to home">‹</button>
+          <div>
+            <p class="eyebrow">Jest Hub</p>
+            <h1 id="notesHeading">Writing &amp; Notes</h1>
+          </div>
+          <button class="new-note" id="newButton"><span aria-hidden="true">＋</span> New note</button>
+        </header>
+
+        <div class="notes-workspace">
+          <aside class="notes-list-panel">
+            <div class="list-tools">
+              <label class="search-box">
+                <span aria-hidden="true">⌕</span>
+                <input id="search" type="search" placeholder="Search" aria-label="Search notes">
+              </label>
+              <select id="sort" aria-label="Sort notes">
+                <option value="updated">Edited</option>
+                <option value="title">Title</option>
+                <option value="created">Created</option>
+              </select>
+            </div>
+            <div class="note-list-heading">
+              <span id="listHeading">All notes</span>
+              <span id="listCount">0</span>
+            </div>
+            <div id="noteList" class="note-list" aria-label="Notes"></div>
+          </aside>
+
+          <article class="editor-panel">
+            <div class="editor-toolbar">
+              <span id="saveState" class="save-state">Saved</span>
+              <div class="editor-actions">
+                <button class="icon-button" id="favorite" title="Favorite" aria-label="Toggle favorite">♡</button>
+                <button class="icon-button" id="duplicate" title="Duplicate" aria-label="Duplicate note">⧉</button>
+                <button class="icon-button" id="export" title="Export" aria-label="Export note">⇩</button>
+                <button class="icon-button" id="print" title="Print" aria-label="Print note">▱</button>
+                <button class="icon-button danger" id="delete" title="Delete" aria-label="Delete note">⌫</button>
+              </div>
+            </div>
+
+            <input class="title-input" id="noteTitle" placeholder="Untitled" aria-label="Note title" autocomplete="off">
+            <div class="note-info">
+              <span id="edited">Just now</span>
+              <span aria-hidden="true">·</span>
+              <select id="category" aria-label="Note collection">
+                <option>Ideas</option>
+                <option>Projects</option>
+                <option>Personal</option>
+              </select>
+            </div>
+
+            <div class="format-bar" role="toolbar" aria-label="Formatting">
+              <select id="blockStyle" aria-label="Text style">
+                <option value="p">Body</option>
+                <option value="h2">Heading</option>
+                <option value="h3">Subheading</option>
+              </select>
+              <span class="format-divider"></span>
+              <button data-command="bold" aria-label="Bold"><b>B</b></button>
+              <button data-command="italic" aria-label="Italic"><i>I</i></button>
+              <button data-command="underline" aria-label="Underline"><u>U</u></button>
+              <button data-command="insertUnorderedList" aria-label="Bulleted list">•≡</button>
+              <button data-command="insertOrderedList" aria-label="Numbered list">1≡</button>
+              <button id="checklist" aria-label="Checklist">☑</button>
+            </div>
+
+            <div id="noteBody" class="body-editor" contenteditable="true" role="textbox" aria-multiline="true" data-placeholder="Start writing…"></div>
+            <div class="editor-footer">
+              <span id="characters">0 characters</span>
+              <span id="words">0 words</span>
+            </div>
+          </article>
+        </div>
       </section>
     </main>
   </div>
-  <script>
-  (()=>{
-    const KEY='jest-hub-notes-v1', $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-    const home=$('#homeView'), writing=$('#notesView'), list=$('#noteList'), title=$('#noteTitle'), body=$('#noteBody'), category=$('#category');
-    const makeId=()=>window.crypto&&crypto.randomUUID?crypto.randomUUID():`${Date.now()}-${Math.random().toString(36).slice(2)}`;
-    const stamp=()=>new Date().toISOString(); let notes=[];
-    try{const parsed=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(parsed))notes=parsed;}catch{}
-    if(!notes.length)notes=[{id:makeId(),title:'A place to begin',body:'<p>Welcome to Jest Hub! This is your little space for ideas, plans, and passing thoughts.</p><p>Use the toolbar for headings, formatting, and lists. Your notes save in this browser. Export a copy whenever you want a backup.</p><ul><li>Tap New note to get started</li><li>Sort notes into collections</li><li>Make this space yours ✨</li></ul>',category:'Ideas',favorite:false,pinned:false,updated:stamp()}];
-    notes=notes.map(n=>({...n,id:n.id||makeId(),title:n.title||'',body:n.body||'',category:['Ideas','Projects','Personal'].includes(n.category)?n.category:'Ideas',favorite:!!n.favorite,updated:n.updated||stamp()}));
-    let currentId=notes[0]?.id||null, filter='All', viewMode='all', saveTimer;
-    const current=()=>notes.find(n=>n.id===currentId)||null;
-    function text(html){const node=document.createElement('div');node.innerHTML=html;return node.innerText||node.textContent||'';}
-    function persist(){try{localStorage.setItem(KEY,JSON.stringify(notes));}catch{$('#saveState').textContent='Storage full — export a backup';}}
-    function date(s){return new Intl.DateTimeFormat(undefined,{month:'short',day:'numeric'}).format(new Date(s));}
-    function matches(){const q=$('#search').value.trim().toLowerCase();return notes.filter(n=>(filter==='All'||n.category===filter)&&(viewMode!=='favorites'||n.favorite)&&(!q||`${n.title} ${text(n.body)} ${n.category}`.toLowerCase().includes(q))).sort((a,b)=>new Date(b.updated)-new Date(a.updated));}
-    function counts(){const value=text(body.innerHTML);const words=value.trim()?value.trim().split(/\s+/).length:0;$('#words').textContent=`${words} ${words===1?'word':'words'}`;$('#characters').textContent=`${value.length} characters`;}
-    function renderEditor(){const n=current();const controls=[title,body,category,$('#favorite'),$('#duplicate'),$('#export'),$('#print'),$('#delete')];controls.forEach(x=>x.disabled=!n);if(!n){title.value='';body.innerHTML='';$('#edited').textContent='';counts();return;}title.value=n.title;body.innerHTML=n.body;category.value=n.category;$('#edited').textContent=`Edited ${date(n.updated)}`;$('#favorite').textContent=n.favorite?'♥ Favorited':'♡ Favorite';counts();}
-    function renderList(){const shown=matches();list.replaceChildren();$('#listCount').textContent=shown.length;$('#listHeading').textContent=viewMode==='favorites'?'Favorites':filter==='All'?'All notes':filter;
-      if(!shown.length){const empty=document.createElement('div');empty.className='empty-list';empty.textContent='No notes in this view yet. Make a note or try another collection.';list.append(empty);return;}
-      shown.forEach(n=>{const b=document.createElement('button');b.className=`note${n.id===currentId?' selected':''}`;b.type='button';const t=document.createElement('div');t.className='note-title-row';t.textContent=`${n.favorite?'♥ ':''}${n.title||'Untitled'}`;const p=document.createElement('div');p.className='note-preview';p.textContent=text(n.body)||'An empty page, full of possibility.';const m=document.createElement('div');m.className='note-meta';const c=document.createElement('span');c.textContent=n.category;const d=document.createElement('span');d.textContent=date(n.updated);m.append(c,d);b.append(t,p,m);b.addEventListener('click',()=>{currentId=n.id;renderList();renderEditor();});list.append(b);});
-    }
-    function renderRecent(){const root=$('#recent');root.replaceChildren();[...notes].sort((a,b)=>new Date(b.updated)-new Date(a.updated)).slice(0,3).forEach(n=>{const b=document.createElement('button');const t=document.createElement('div');t.className='recent-title';t.textContent=n.title||'Untitled';const p=document.createElement('div');p.className='recent-preview';p.textContent=text(n.body)||'An empty page';const m=document.createElement('div');m.className='recent-meta';m.textContent=`${n.category} · ${date(n.updated)}`;b.append(t,p,m);b.addEventListener('click',()=>{currentId=n.id;open('All','all');});root.append(b);});if(!root.children.length){const e=document.createElement('div');e.className='empty';e.textContent='Your first note is waiting to happen.';root.append(e);}}
-    function updateCrumb(){const label=viewMode==='favorites'?'Favorites':filter==='All'?'Writing & Notes':filter;$('#crumbPath').textContent=`　/　${label}`;$('#notesHeading').textContent=label;}
-    function showScreen(which){const on=which==='notes';home.classList.toggle('active',!on);writing.classList.toggle('active',on);$('#searchWrap').hidden=!on;$('#newButton').hidden=!on;$('#homeNav').classList.toggle('active',!on);$('#writingNav').classList.toggle('active',on&&viewMode!=='favorites'&&filter==='All');$('#favoritesNav').classList.toggle('active',on&&viewMode==='favorites');$('#allNotesNav').classList.toggle('active',on&&viewMode==='all'&&filter==='All');$$('[data-filter]').forEach(b=>b.classList.toggle('active',on&&b.dataset.filter===filter));$('#crumbPath').textContent=on?`　/　${viewMode==='favorites'?'Favorites':filter==='All'?'Writing & Notes':filter}`:'　/　Home';$('#notesHeading').textContent=viewMode==='favorites'?'Favorites':filter==='All'?'Writing & Notes':filter;renderList();if(on)renderEditor();}
-    function open(which='All',mode='all'){filter=which;viewMode=mode;showScreen('notes');}
-    function save(){const n=current();if(!n)return;n.title=title.value;n.body=body.innerHTML;n.category=category.value;n.updated=stamp();persist();$('#saveState').textContent='Saved on this device';$('#edited').textContent=`Edited ${date(n.updated)}`;counts();renderList();renderRecent();}
-    function schedule(){ $('#saveState').textContent='Saving…';clearTimeout(saveTimer);saveTimer=setTimeout(save,250);}
-    function create(){const n={id:makeId(),title:'',body:'',category:filter==='All'?'Ideas':filter,favorite:false,pinned:false,updated:stamp()};notes.unshift(n);currentId=n.id;filter='All';viewMode='all';$('#search').value='';showScreen('notes');title.focus();persist();}
-    function remove(){const n=current();if(!n||!confirm(`Delete “${n.title||'Untitled'}” from this browser?`))return;notes=notes.filter(x=>x.id!==n.id);currentId=notes[0]?.id||null;persist();renderList();renderEditor();renderRecent();}
-    function exportText(){const n=current();if(!n)return;const a=document.createElement('a'),url=URL.createObjectURL(new Blob([`${n.title||'Untitled'}\n${n.category} · ${new Date(n.updated).toLocaleString()}\n\n${text(n.body)}`],{type:'text/plain;charset=utf-8'}));a.href=url;a.download=`${(n.title||'jest-hub-note').replace(/[^a-z0-9-_ ]/gi,'').trim().replace(/\s+/g,'-')||'jest-hub-note'}.txt`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
-    function command(name,value){body.focus();document.execCommand(name,false,value||null);schedule();}
-    $('#homeNav').onclick=()=>showScreen('home');$('#writingNav').onclick=()=>open();$('#openWriting').onclick=()=>open();$('#newButton').onclick=create;$('#allNotesNav').onclick=()=>open();$('#favoritesNav').onclick=()=>open('All','favorites');
-    $$('[data-filter]').forEach(b=>b.onclick=()=>open(b.dataset.filter));$$('[data-open]').forEach(b=>b.onclick=()=>open(b.dataset.open));
-    title.addEventListener('input',schedule);body.addEventListener('input',()=>{counts();schedule();});category.addEventListener('change',save);$('#search').addEventListener('input',renderList);
-    $$('.toolbar [data-cmd]').forEach(b=>{b.addEventListener('mousedown',e=>e.preventDefault());b.onclick=()=>command(b.dataset.cmd);});$('#blockStyle').onchange=e=>command('formatBlock',e.target.value);$('#checklist').addEventListener('mousedown',e=>e.preventDefault());$('#checklist').onclick=()=>{body.focus();document.execCommand('insertHTML',false,'<ul><li><input type="checkbox"> New task</li></ul><p><br></p>');schedule();};
-    $('#favorite').onclick=()=>{const n=current();if(!n)return;n.favorite=!n.favorite;n.updated=stamp();persist();renderEditor();renderList();renderRecent();};$('#duplicate').onclick=()=>{const n=current();if(!n)return;const copy={...n,id:makeId(),title:`${n.title||'Untitled'} copy`,favorite:false,updated:stamp()};notes.unshift(copy);currentId=copy.id;persist();renderList();renderEditor();renderRecent();};$('#export').onclick=exportText;$('#print').onclick=()=>window.print();$('#delete').onclick=remove;
-    window.addEventListener('beforeunload',()=>{clearTimeout(saveTimer);save();});$('#today').textContent=new Intl.DateTimeFormat(undefined,{weekday:'long',month:'long',day:'numeric'}).format(new Date());persist();renderRecent();showScreen('home');
-  })();
-  </script>
+  <script src="app.js"></script>
 </body>
 </html>
